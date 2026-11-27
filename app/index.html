@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FridayFinds — Black Friday Deal Finder</title>
+  <meta name="description" content="30 Black Friday and Cyber Monday deals, each price checked by hand on 27 November 2026. Search, filter by category, store and discount, and see an honest verdict for every deal.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <div class="brand">
+        <span class="logo">FF</span>
+        <div>
+          <h1>FridayFinds</h1>
+          <p class="tagline">Black Friday deals, checked by hand.</p>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong id="stat-deals">30</strong><span>verified deals</span></div>
+        <div class="stat"><strong id="stat-stores">4</strong><span>stores</span></div>
+        <div class="stat"><strong id="stat-categories">11</strong><span>categories</span></div>
+        <div class="stat"><strong id="stat-maxcut">70%</strong><span>biggest cut</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="board">
+      <div class="intro">
+        <h2>Every deal below was checked today.</h2>
+        <p>Each price was read from the store or from a deals source naming the store on
+        <strong>27 November 2026</strong>. The verdict is honest: a deal is only a
+        “New low” when a source reported it as the lowest price ever; everything else is
+        graded on the size of the cut. Prices can change — the store page is the final word.</p>
+      </div>
+
+      <div class="filters">
+        <label class="search-box">
+          <span class="label">Search</span>
+          <input id="search" type="search" placeholder="Try “AirPods”, “TV”, “Dyson”…" autocomplete="off">
+        </label>
+        <div class="selects">
+          <label><span class="label">Store</span>
+            <select id="store-select">
+              <option value="All">All stores</option>
+            </select>
+          </label>
+          <label><span class="label">Min. discount</span>
+            <select id="discount-select">
+              <option value="0">Any discount</option>
+              <option value="20">20% off or more</option>
+              <option value="30">30% off or more</option>
+              <option value="50">50% off or more</option>
+            </select>
+          </label>
+          <label><span class="label">Sort by</span>
+            <select id="sort-select">
+              <option value="discount">Biggest discount</option>
+              <option value="saving">Biggest saving ($)</option>
+              <option value="price">Lowest price</option>
+              <option value="verdict">Best verdict</option>
+            </select>
+          </label>
+        </div>
+        <div id="chips" class="chips" aria-label="Categories"></div>
+      </div>
+
+      <p id="count-line" class="count" aria-live="polite"></p>
+      <div id="grid" class="grid"></div>
+    </section>
+
+    <section id="detail" hidden></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h3>How the prices were checked</h3>
+      <p>On 27 November 2026 the agent that built this page read the Black Friday
+      sale pages and deal roundups for Amazon, Best Buy, Walmart and Target and
+      recorded each product's sale price and usual price with the source that showed
+      it. Every deal card shows that source and the time it was checked. A link goes
+      to the store's search for the product, so you can see the live price before
+      buying. FridayFinds is not affiliated with Amazon, Best Buy, Walmart, Target,
+      or any brand on this page, and it earns nothing from the links.</p>
+      <p class="fineprint">Prices change during Black Friday; check the store page before you buy.
+      Deal finder built for the make.fun Black Friday Deal Finder competition.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
